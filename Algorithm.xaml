@@ -1,0 +1,10 @@
+﻿<local:BasePage x:Class="WpfApp1.Pages.Algorithm"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:local="clr-namespace:WpfApp1.Pages"
+      Title="调度算法管理">
+    <Grid>
+        <TextBlock Text="调度算法页面" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Top"/>
+    </Grid>
+</local:BasePage>
+

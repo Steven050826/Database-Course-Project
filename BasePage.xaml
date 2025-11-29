@@ -1,0 +1,35 @@
+﻿<Page x:Class="WpfApp1.Pages.BasePage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="基础管理">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="基础数据管理" FontSize="16" FontWeight="Bold" Margin="0,0,0,10"/>
+
+        <DataGrid x:Name="dataGridView1" Grid.Row="1" 
+                  AutoGenerateColumns="True"
+                  CanUserAddRows="True"
+                  CanUserDeleteRows="False"
+                  SelectionMode="Single"
+                  IsReadOnly="False"
+                  Margin="0,0,120,0"/>
+
+        <StackPanel Grid.Row="1" Orientation="Vertical" VerticalAlignment="Top" HorizontalAlignment="Right" Width="100" Margin="10">
+            <Button x:Name="btnAdd" Content="增加" Click="btnAdd_Click" Margin="0,5" Padding="10,5"/>
+            <Button x:Name="btnDelete" Content="删除" Click="btnDelete_Click" Margin="0,5" Padding="10,5"/>
+            <Button x:Name="btnEdit" Content="修改" Click="btnEdit_Click" Margin="0,5" Padding="10,5"/>
+            <Button x:Name="btnRefresh" Content="刷新" Click="btnRefresh_Click" Margin="0,5" Padding="10,5"/>
+        </StackPanel>
+
+        <StatusBar Grid.Row="2">
+            <StatusBarItem>
+               
+            </StatusBarItem>
+        </StatusBar>
+    </Grid>
+</Page>

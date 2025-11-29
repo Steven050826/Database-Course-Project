@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <ApplicationDefinition Update="App.xaml">
+      <SubType>Designer</SubType>
+    </ApplicationDefinition>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Update="Algorithm.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="DataAnalysis.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="DataAnalysisMainPage.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="DataManagementPage.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="DDock.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="LoginWindow.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Port.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="PortEfficiencyAnalysis.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Port_Berth.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="ShipVisitPortInfo.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="User.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Window1.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="Algorithm.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="DataAnalysis.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="LoginWindow.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="MainWindow.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Port.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Port_Berth.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="ShipVisitPortInfo.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Window1.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+  </ItemGroup>
+</Project>

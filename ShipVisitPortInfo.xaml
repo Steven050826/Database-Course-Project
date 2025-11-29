@@ -1,0 +1,10 @@
+﻿<local:BasePage x:Class="WpfApp1.Pages.ShipVisitPortInfo"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:local="clr-namespace:WpfApp1.Pages"
+      Title="船舶到港信息">
+    <Grid>
+        <TextBlock Text="船舶到港信息页面" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Top"/>
+    </Grid>
+</local:BasePage>
+
